@@ -2,6 +2,10 @@
 
 I build web apps with React and TypeScript and Android games with Godot. My projects explore how software can keep track of what players own, what they earn, and what changes each time they play.
 
+| [Deckwright](https://github.com/jessejamesblack/Deckwright-showcase) | [Endless Helicopter Reborn](https://github.com/jessejamesblack/endless-helicopter-reborn) |
+| :---: | :---: |
+| [![Deckwright playtest with a seven-card opening hand and the option to keep or redraw](https://raw.githubusercontent.com/jessejamesblack/Deckwright-showcase/main/docs/screenshots/playtest.jpg)](https://github.com/jessejamesblack/Deckwright-showcase#inside-deckwright) | [![Endless Helicopter Reborn gameplay showing a flight through the obstacle course](https://raw.githubusercontent.com/jessejamesblack/endless-helicopter-reborn/main/docs/media/readme-run.png)](https://github.com/jessejamesblack/endless-helicopter-reborn#gameplay-preview) |
+
 ## Deckwright
 
 **React · TypeScript · Node.js**
