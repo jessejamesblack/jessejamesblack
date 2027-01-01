@@ -2,7 +2,7 @@
 
 I'm a **full-stack software engineer** based in Indianapolis. I build React and TypeScript interfaces, Node.js APIs, and cloud services on AWS. I'm especially interested in keeping data consistent when people edit a shared collection or a game syncs progress across devices.
 
-| [Deckwright](https://github.com/jessejamesblack/Deckwright-showcase) | [Endless Helicopter Reborn](https://github.com/jessejamesblack/endless-helicopter-reborn) |
+| [Deckwright · Technical case study](https://github.com/jessejamesblack/Deckwright-showcase) | [Endless Helicopter Reborn](https://github.com/jessejamesblack/endless-helicopter-reborn) |
 | :---: | :---: |
 | [![Deckwright playtest with a seven-card opening hand and the option to keep or redraw](https://raw.githubusercontent.com/jessejamesblack/Deckwright-showcase/main/docs/screenshots/playtest.jpg)](https://github.com/jessejamesblack/Deckwright-showcase#inside-deckwright) | [![Endless Helicopter Reborn gameplay showing a flight through the obstacle course](https://raw.githubusercontent.com/jessejamesblack/endless-helicopter-reborn/main/docs/media/readme-run.png)](https://github.com/jessejamesblack/endless-helicopter-reborn#gameplay-preview) |
 
@@ -20,11 +20,13 @@ I'm a **full-stack software engineer** based in Indianapolis. I build React and 
 
 **React · TypeScript · Node.js**
 
-[Try the guest builder](https://deckwright.cards/?guest=1&work=builder) · [See screenshots and the design walkthrough](https://github.com/jessejamesblack/Deckwright-showcase)
+[Read the technical case study](https://github.com/jessejamesblack/Deckwright-showcase#architecture) · [Explore the sample deck](https://deckwright.cards/?example=mothman) · [Try the guest builder](https://deckwright.cards/?guest=1&work=builder)
 
 A Magic: The Gathering player can include the same card in a dozen deck lists but use a single physical copy in only one deck at a time. I built Deckwright to show which decks a player can assemble without taking another apart.
 
-I separated deck plans from reservations for physical copies. The interface and automated tests use the same allocation logic. One rule I test is that moving a card from a binder to a deck must leave the total number of owned copies unchanged.
+I separated deck plans from reservations for physical copies. Moving a card from a binder to a deck changes its location while keeping the total number of owned copies constant.
+
+**Testing shared inventory.** I simulate importing four copies of a card and losing the confirmation from the server. When the client retries, the collection must still contain exactly four copies. A separate test checks that two simultaneous imports of 5,000 distinct rows each preserve all 10,000 entries. [See the test scenarios and results](https://github.com/jessejamesblack/Deckwright-showcase#verification).
 
 ## Endless Helicopter Reborn
 
@@ -34,7 +36,9 @@ I separated deck plans from reservations for physical copies. The interface and 
 
 I built a mobile arcade game where players dodge obstacles, fire missiles, and choose upgrades as each flight gets harder.
 
-Upgrades last one run. Vehicle unlocks and daily mission progress carry over. I track mission progress during play so players can see it immediately, then guard against counting the same progress again when the results screen opens.
+Upgrades last one run. Vehicle unlocks and daily mission progress carry over.
+
+**Testing mission progress.** My regression test starts a player at four of five ammo pickups. The fifth pickup must complete the mission immediately. When the end-of-run summary reports that same pickup, the count must stay at five. [Read the regression test](https://github.com/jessejamesblack/endless-helicopter-reborn/blob/1baefc552f7c20aa49e0f44c15c7fb125bfa861b/tools/validate_daily_mission_expansion.gd#L167-L186).
 
 ## Contact
 
