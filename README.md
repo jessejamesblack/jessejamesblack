@@ -1,10 +1,20 @@
 # Jesse-James Black
 
-I build web apps with React and TypeScript and Android games with Godot. My projects explore how software can keep track of what players own, what they earn, and what changes each time they play.
+I'm a **full-stack software engineer** based in Indianapolis. I build React and TypeScript interfaces, Node.js APIs, and cloud services on AWS. I'm especially interested in keeping data consistent when people edit a shared collection or a game syncs progress across devices.
 
 | [Deckwright](https://github.com/jessejamesblack/Deckwright-showcase) | [Endless Helicopter Reborn](https://github.com/jessejamesblack/endless-helicopter-reborn) |
 | :---: | :---: |
 | [![Deckwright playtest with a seven-card opening hand and the option to keep or redraw](https://raw.githubusercontent.com/jessejamesblack/Deckwright-showcase/main/docs/screenshots/playtest.jpg)](https://github.com/jessejamesblack/Deckwright-showcase#inside-deckwright) | [![Endless Helicopter Reborn gameplay showing a flight through the obstacle course](https://raw.githubusercontent.com/jessejamesblack/endless-helicopter-reborn/main/docs/media/readme-run.png)](https://github.com/jessejamesblack/endless-helicopter-reborn#gameplay-preview) |
+
+## Technical skills
+
+| Area | Technologies |
+| --- | --- |
+| Frontend | React, TypeScript, JavaScript, HTML, CSS |
+| Backend | Node.js, REST APIs, AWS Lambda, API Gateway |
+| Data and authentication | DynamoDB, Supabase, Amazon Cognito |
+| Testing and delivery | Node.js test runner, Playwright, GitHub Actions, Git |
+| Game development | Godot, GDScript, Android |
 
 ## Deckwright
 
@@ -25,3 +35,7 @@ I separated deck plans from reservations for physical copies. The interface and 
 I built a mobile arcade game where players dodge obstacles, fire missiles, and choose upgrades as each flight gets harder.
 
 Upgrades last one run. Vehicle unlocks and daily mission progress carry over. I track mission progress during play so players can see it immediately, then guard against counting the same progress again when the results screen opens.
+
+## Contact
+
+I'm interested in **full-stack and general software engineering roles**. [Connect with me on LinkedIn](https://www.linkedin.com/in/jesse-james-b-229702136/) to discuss an opportunity or ask about either project.
